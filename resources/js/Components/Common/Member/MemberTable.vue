@@ -64,6 +64,7 @@ const {
     columns: () => columns,
     sortColumn: () => props.sortColumn,
     sortDirection: () => props.sortDirection,
+    tieBreakColumn: 'name',
 });
 
 function handleSort(column: SortColumn) {
